@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    - name: 💬 GitHub Discussions — Feature Requests
+      url: https://github.com/orgs/GitbookIO/discussions/categories/feature-requests
+      about: Share ideas and vote on feature requests in the GitBook community
+    - name: ❓ GitHub Discussions — Help & Support
+      url: https://github.com/orgs/GitbookIO/discussions
+      about: Ask questions and get help from the community
